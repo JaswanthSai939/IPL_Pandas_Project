@@ -9,6 +9,9 @@ venv/
 env/
 ENV/
 
+# Dataset
+IPL.csv
+
 # Output files
 filtered_output.csv
 

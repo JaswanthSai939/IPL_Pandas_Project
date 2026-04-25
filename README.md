@@ -35,7 +35,15 @@ IPL_Pandas_Project/
 └── requirements.txt       # Dependencies
 ```
 
----
+## Dataset
+
+The dataset is not included in this repository due to GitHub file size limits.
+
+You can download the dataset from:
+- Kaggle IPL Dataset
+
+After downloading, place the file in the project folder:
+
 
 ## Features Implemented
 
