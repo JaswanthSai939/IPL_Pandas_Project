@@ -1,4 +1,4 @@
-# 🏏 IPL Data Analysis using Pandas
+# IPL Data Analysis using Pandas
 
 This study focuses on analyzing an IPL (Indian Premier League) ball-by-ball dataset using the Pandas library in Python. It demonstrates fundamental data analysis operations such as data loading, inspection, filtering, and statistical summary.
 
